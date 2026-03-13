@@ -1,0 +1,170 @@
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.video {
+    max-width: 20rem; 
+    height: auto;
+    margin: 1rem;
+    border-radius: 1rem;    
+}
+
+#video-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: space-between;
+    margin-left: 5rem;
+    margin-right: 5rem;
+    margin-bottom: 5rem;
+}
+
+header {
+    display: flex;
+    margin-left: 5rem;
+    margin-right: 5rem;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    border-radius: 50rem;
+    border-style: solid;
+    border-color: #495E57;
+    border-width: 0.1rem;
+}
+
+header > img {
+    width: 12rem;
+}
+
+nav {
+    display: block;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    padding-right: 2rem;
+    justify-items: space-between;
+    margin:0;
+}
+
+li a {
+    font-size: 1rem;
+    color: #495E57;
+    text-decoration: none;
+    padding-left:2rem;
+}
+
+li a:hover {
+    font-weight: 500;
+    color: #263F36;
+}
+
+link a:focus {
+    font-style: bold;
+    color: #263F36;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-left: 5rem;
+    margin-right: 5rem;
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.section-title {
+    display: block;
+    margin-left: 5rem;
+    margin-top: 6rem;
+    margin-bottom: 2rem;
+}
+
+.card {
+    max-width: 20rem;
+    border-radius: 1rem;
+    margin: 1rem;
+}
+
+.card:focus {
+    filter: drop-shadow(0, 0, 0.75rem lightgrey);
+}
+
+.card-image {
+    margin: 2rem;
+}
+
+
+body {
+    background-color: #FFFCF5;
+    font-family: Inter;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    margin-left:3rem;
+    margin-right: 3rem;
+}
+
+heading {
+    display: block;
+    margin-left: 5rem;
+}
+
+h1 {
+    font-size: 3rem;
+    font-family: inter;
+    font-weight: 700;
+    max-width: 64rem;
+    text-align: left;
+    margin-top: 6rem;
+    margin-bottom: 2rem;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 300;
+    font-family: inter;
+    max-width: 64rem;
+    text-align: left;
+    line-height: 2.5rem;
+}
+
+h3 {
+    font-size: 2 rem;
+    font-weight: 300;
+    font-family: inter;
+}
+
+.prices {
+    display: flex;
+    flex-direction: row;
+    justify-items: space-between;
+    margin: 5rem;
+}
+
+.table table {
+    background-color: #FFFCF5;
+    width: 30rem;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-items: space-between;
+    margin-left: 5rem;
+    align-items: center;
+}
+
+footer div > img {
+    width: 12rem;
+}
+
